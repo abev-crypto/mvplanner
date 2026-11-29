@@ -1,0 +1,1 @@
+{"name":"cutline-mv-planner","private":true,"type":"module","scripts":{"start":"node server.mjs --open","test":"node --test tests/model.test.mjs tests/mcp.test.mjs tests/project-files.test.mjs"},"engines":{"node":">=22"}}
